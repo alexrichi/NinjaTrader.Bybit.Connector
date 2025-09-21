@@ -49,3 +49,6 @@ For example, in the figure below, the real Ask volume is 1.665 and the real Bid 
 
 **v 1.1.1**
 + Fixed history loading.
+
+**v 1.1.2**
++ Microsoft.Extensions.Logging.dll is included in the installation file.
